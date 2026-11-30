@@ -173,7 +173,7 @@
     <body>
         <div class="login-box">
             <div class="login-header">
-                <div class="login-brand">SMKN 1 LUMAJANG</div>
+                <div class="login-brand">SMK</div>
                 <h3 class="login-title"><?= $title ?></h3>
             </div>
 
