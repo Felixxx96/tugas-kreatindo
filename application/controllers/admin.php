@@ -12,7 +12,7 @@ class Admin extends CI_Controller
     public function index()
     {
         $data = array(
-            'title'       => 'SMK 1 Lumajang',
+            'title'       => 'SMK',
             'title2'      => 'Dashboard',
             // TAMBAHAN: Hitung otomatis jumlah data dari masing-masing tabel
             'total_kelas' => $this->db->count_all('tbl_kelas'),
@@ -45,7 +45,7 @@ class Admin extends CI_Controller
             if ( !$this->upload->do_upload('foto_kepsek'))
             {
                $data = array(
-                    'title' => 'SMK 1 Lumajang',
+                    'title' => 'SMK ',
                     'title2' => 'Setting Web Sekolah',
                     'setting' => $this->m_setting->detail(),
                     'isi' => 'admin/v_setting'
@@ -98,7 +98,7 @@ class Admin extends CI_Controller
         }
         
         $data = array(
-            'title' => 'SMK 1 Lumajang',
+            'title' => 'SMK',
             'title2' => 'Setting Web Sekolah',
             'setting' => $this->m_setting->detail(),
             'isi' => 'admin/v_setting'

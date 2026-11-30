@@ -7,7 +7,7 @@
         <meta name="description" content="">
         <meta name="author" content="">
 
-        <title>SMK 1 Lumajang</title>
+        <title>SMK</title>
 
         <!-- Bootstrap Core CSS -->
         <link href="<?= base_url(); ?>template/back-end/css/bootstrap.min.css" rel="stylesheet">
